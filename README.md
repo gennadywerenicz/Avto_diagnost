@@ -1,5 +1,5 @@
 # avto-diagnost — диагностический навигатор неисправностей авто
-> Чистый публичный репозиторий: https://github.com/gennadywerenicz/avto-diagnost
+> Чистый публичный репозиторий: https://github.com/gennadywerenicz/Avto_diagnost
 > Телефонная версия без бота: папка `avto-diagnost-pwa/`.
 
 
